@@ -35,7 +35,7 @@ Team project. I worked on it for 5 years, first as Gameplay Programmer, then as 
 
 **[See Repository](https://github.com/samiloztoprak/match3)**
 
-<img width="300" height="533" alt="gameplay_4" src="https://github.com/samiloztoprak/match3/raw/main/ProjectExternal/readme/bomb.gif" />
+<img width="400" alt="gameplay_4" src="https://github.com/samiloztoprak/match3/raw/main/ProjectExternal/readme/bomb.gif" />
 
 A Match-3 game I am building to show clean, testable game architecture.
 
