@@ -31,18 +31,22 @@ Team project. I worked on it for 5 years, first as Gameplay Programmer, then as 
 - Sequencer-driven camera work for takedowns
 - Many gameplay features: weapons, movement abilities (vault), doors and interactions
 
-### Match-3 Puzzle Game (Unity / C#) — in progress
+### Circus Royale — Match-3 Puzzle Game (Unity / C#)
 
 **[See Repository](https://github.com/samiloztoprak/match3)**
 
-<img width="400" alt="gameplay_4" src="https://github.com/samiloztoprak/match3/raw/main/ProjectExternal/readme/bomb.gif" />
+<img width="400" alt="Circus Royale gameplay" src="https://github.com/samiloztoprak/match3/raw/main/ProjectExternal/readme/bomb.gif" />
 
-A Match-3 game I am building to show clean, testable game architecture.
+A 100-level, circus-themed match-3 for Android, built around a pure C# core to keep the architecture clean and testable.
 
-- **Pure C# core** with no Unity references, so all game rules can be tested with NUnit without opening Unity
-- **Command pattern** for moves: each turn and all cascades are resolved first, then the presentation layer replays them step by step with animations
-- Obstacles (boxes, chains) and a **data-driven shape detection** system for match shapes
-- **Object pooling** for pieces and particles, zero GC allocation at runtime (checked with the Unity Profiler)
+- **Pure C# core, zero Unity references** — every match, cascade and special-piece interaction is covered by NUnit tests that run without opening the Editor
+- Swap-based match-3 with Rockets, TNT, Propellers and Light Balls, plus all ten special-piece combinations and chain reactions
+- **Command pattern with timed turn data**: each turn and every cascade it triggers is fully resolved in Core first, then replayed step by step by the Presentation layer with DOTween animations
+- Layered boards with holes, boxes, locks, 2×2 cages, grass and collectible toys; goals and move budgets vary per level
+- Hammer, Row, Column and Shuffle boosters, a star-powered reward wheel and a card-collection meta-game
+- A custom in-editor Level Editor plus a seeded Level Generator, both backed by a bot that plays thousands of simulated turns per level to report win rate and star thresholds
+- Levels 1–50 ship with the build; levels 51–100 and the card collection are delivered remotely through Firebase Hosting and Addressables
+- Object pooling for pieces, effects and reward icons, plus a rewritten move-availability check that cut 7,904 per-turn allocations down to a local, collection-free check; a profiling pass (measured with the Unity Profiler) took gameplay from 30 FPS to a steady **60 FPS** on a mid-range Android device, with median GC.Collect time down from 4.7 ms to 1.5 ms
 
 ---
 
