@@ -21,7 +21,8 @@ My own plugin, published on Fab. I designed and wrote everything myself.
 
 ### Black State — Motion Blur Game Studio (UE5 / C++)
 **[Watch the trailer](https://www.youtube.com/watch?v=FJP2comhcN8)**
-<img width="1280" height="720" alt="blackstate_takedown" src="https://github.com/user-attachments/assets/b2d34eb9-4f45-41ae-9fce-d9686cf94a5d" />
+
+https://github.com/user-attachments/assets/02d73b5d-6926-4791-84fa-a5f5096cf25e
 
 Team project. I worked on it for 5 years, first as Gameplay Programmer, then as Mid Game Developer. My main systems:
 
