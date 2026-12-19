@@ -28,7 +28,7 @@ Team project. I worked on it for 5 years, first as Gameplay Programmer, then as 
 
 <img width="400" alt="Circus Royale gameplay" src="https://github.com/samiloztoprak/match3/raw/main/ProjectExternal/readme/bomb.gif" />
 
-A 100-level, circus-themed match-3 for Android, built around a pure C# core to keep the architecture clean and testable.
+A 600-level, circus-themed match-3 for Android, built around a pure C# core to keep the architecture clean and testable.
 
 - **Pure C# core, zero Unity references** — every match, cascade and special-piece interaction is covered by NUnit tests that run without opening the Editor
 - Swap-based match-3 with Rockets, TNT, Propellers and Light Balls, plus all ten special-piece combinations and chain reactions
@@ -36,7 +36,7 @@ A 100-level, circus-themed match-3 for Android, built around a pure C# core to k
 - Layered boards with holes, boxes, locks, 2×2 cages, grass and collectible toys; goals and move budgets vary per level
 - Hammer, Row, Column and Shuffle boosters, a star-powered reward wheel and a card-collection meta-game
 - A custom in-editor Level Editor plus a seeded Level Generator, both backed by a bot that plays thousands of simulated turns per level to report win rate and star thresholds
-- Levels 1–50 ship with the build; levels 51–100 and the card collection are delivered remotely through Firebase Hosting and Addressables
+- Levels 1–50 ship with the build; levels 51–600 and the card collection are delivered remotely through Firebase Hosting and Addressables
 - Object pooling for pieces, effects and reward icons, plus a rewritten move-availability check that cut 7,904 per-turn allocations down to a local, collection-free check; a profiling pass (measured with the Unity Profiler) took gameplay from 30 FPS to a steady **60 FPS** on a mid-range Android device, with median GC.Collect time down from 4.7 ms to 1.5 ms
 
 ### SmoothPath — AI Path Smoothing Plugin (UE5 / C++)
