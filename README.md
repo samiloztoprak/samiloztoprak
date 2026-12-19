@@ -9,16 +9,6 @@ I have 5 years of professional experience building gameplay systems in Unreal En
 
 ## Featured Work
 
-### SmoothPath — AI Path Smoothing Plugin (UE5 / C++)
-**[View on Fab](https://fab.com/sellers/SamilOztoprak)**
-<img width="1280" height="720" alt="smoothpath_banner" src="https://github.com/user-attachments/assets/9766a3ec-85cc-45a4-b4cb-991fb74ade33" />
-
-My own plugin, published on Fab. I designed and wrote everything myself.
-
-- Overrides Unreal's navmesh pathfinding (`FNavMeshPath`, `ARecastNavMesh`)
-- Custom funnel algorithm with offset parameters
-- Catmull-Rom spline processing, so AI characters follow smooth paths instead of sharp corners
-
 ### Black State — Motion Blur Game Studio (UE5 / C++)
 **[Watch the trailer](https://www.youtube.com/watch?v=FJP2comhcN8)**
 
@@ -48,6 +38,16 @@ A 100-level, circus-themed match-3 for Android, built around a pure C# core to k
 - A custom in-editor Level Editor plus a seeded Level Generator, both backed by a bot that plays thousands of simulated turns per level to report win rate and star thresholds
 - Levels 1–50 ship with the build; levels 51–100 and the card collection are delivered remotely through Firebase Hosting and Addressables
 - Object pooling for pieces, effects and reward icons, plus a rewritten move-availability check that cut 7,904 per-turn allocations down to a local, collection-free check; a profiling pass (measured with the Unity Profiler) took gameplay from 30 FPS to a steady **60 FPS** on a mid-range Android device, with median GC.Collect time down from 4.7 ms to 1.5 ms
+
+### SmoothPath — AI Path Smoothing Plugin (UE5 / C++)
+**[View on Fab](https://fab.com/sellers/SamilOztoprak)**
+<img width="1280" height="720" alt="smoothpath_banner" src="https://github.com/user-attachments/assets/9766a3ec-85cc-45a4-b4cb-991fb74ade33" />
+
+My own plugin, published on Fab. I designed and wrote everything myself.
+
+- Overrides Unreal's navmesh pathfinding (`FNavMeshPath`, `ARecastNavMesh`)
+- Custom funnel algorithm with offset parameters
+- Catmull-Rom spline processing, so AI characters follow smooth paths instead of sharp corners
 
 ---
 
